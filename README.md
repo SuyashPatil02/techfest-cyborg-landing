@@ -20,4 +20,4 @@ A highly responsive, premium futuristic landing page built for the **Techfest II
 ## 🛠️ Installation & Setup
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/yourusername/techfest-cyborg-landing.git](https://github.com/yourusername/techfest-cyborg-landing.git)
+   git clone [https://github.com/SuyashPatil02/techfest-cyborg-landing.git](https://github.com/SuyashPatil02/techfest-cyborg-landing.git)
