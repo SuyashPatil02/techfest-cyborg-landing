@@ -14,8 +14,11 @@ A highly responsive, premium futuristic landing page built for the **Techfest II
 *   **Intersection Observer Animations:** Content dynamically reveals itself as the user scrolls.
 *   **Responsive Design & Mobile Menu:** Fully optimized for mobile devices with an animated hamburger menu.
 
-## 🚀 Live Demo
-*(Insert your Google Drive Video Link or Vercel/Netlify Live Link Here)*
+## 🚀 Screenshorts
+<img width="1860" height="910" alt="image" src="https://github.com/user-attachments/assets/06b15be8-b5fc-409c-aee5-07587cbf0f52" />
+<img width="1866" height="914" alt="image" src="https://github.com/user-attachments/assets/d4eb38d6-0a53-44c8-8212-1fbcb4e082b2" />
+<img width="1842" height="914" alt="image" src="https://github.com/user-attachments/assets/5fce9319-143d-48b4-bd01-7502d49ad598" />
+
 
 ## 🛠️ Installation & Setup
 1. Clone the repository:
