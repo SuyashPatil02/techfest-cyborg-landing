@@ -18,6 +18,7 @@ A highly responsive, premium futuristic landing page built for the **Techfest II
 
 🔗 https://techfest-cyborg-landing-delta.vercel.app
 
+
 ## 🚀 Screenshorts
 <img width="1860" height="910" alt="image" src="https://github.com/user-attachments/assets/06b15be8-b5fc-409c-aee5-07587cbf0f52" />
 <img width="1866" height="914" alt="image" src="https://github.com/user-attachments/assets/d4eb38d6-0a53-44c8-8212-1fbcb4e082b2" />
